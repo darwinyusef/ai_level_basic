@@ -1,0 +1,710 @@
+{
+ "modulo": "transformaciones",
+ "titulo": "Transformaciones, transiciones y animaciones",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Acción táctil",
+   "parrafos": [
+    "Desactiva los gestos táctiles del navegador, como scroll y zoom, para gestionarlos por código."
+   ],
+   "texto": "Acción táctil\nDesliza aquí\nDesactiva los gestos táctiles del navegador, como scroll y zoom, para gestionarlos por código.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Transformaciones",
+   "parrafos": [
+    "Gira el elemento cuarenta y cinco grados; en v4 ya no hace falta añadir transform."
+   ],
+   "texto": "Transformaciones\nGira el elemento cuarenta y cinco grados; en v4 ya no hace falta añadir transform.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Escalado",
+   "parrafos": [
+    "Escala el elemento al ciento cincuenta por ciento de su tamaño sin alterar el espacio que ocupa."
+   ],
+   "texto": "Escalado\nEscala el elemento al ciento cincuenta por ciento de su tamaño sin alterar el espacio que ocupa.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Rotación",
+   "parrafos": [
+    "Gira el elemento noventa grados en sentido horario, útil para flechas, iconos y textos verticales."
+   ],
+   "texto": "Rotación\n↑\nGira el elemento noventa grados en sentido horario, útil para flechas, iconos y textos verticales.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Sesgado",
+   "parrafos": [
+    "Inclina el elemento seis grados en el eje horizontal, deformándolo en paralelogramo."
+   ],
+   "texto": "Sesgado\nInclina el elemento seis grados en el eje horizontal, deformándolo en paralelogramo.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Traslación",
+   "parrafos": [
+    "Desplaza el elemento 1rem a la izquierda sin modificar el flujo del documento."
+   ],
+   "texto": "Traslación\nDesplaza el elemento 1rem a la izquierda sin modificar el flujo del documento.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Origen de la transformación",
+   "parrafos": [
+    "Fija el centro del elemento como punto de transformación, que es el comportamiento por defecto."
+   ],
+   "texto": "Origen de la transformación\nFija el centro del elemento como punto de transformación, que es el comportamiento por defecto.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Origen de transformación X",
+   "parrafos": [
+    "Fija el borde izquierdo como punto fijo de rotaciones y escalados."
+   ],
+   "texto": "Origen de transformación X\nFija el borde izquierdo como punto fijo de rotaciones y escalados.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Origen de transformación Y",
+   "parrafos": [
+    "Fija el borde superior como punto fijo de rotaciones y escalados."
+   ],
+   "texto": "Origen de transformación Y\nFija el borde superior como punto fijo de rotaciones y escalados.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Origen de transformación Z",
+   "parrafos": [
+    "Fija el borde inferior como punto fijo de rotaciones y escalados."
+   ],
+   "texto": "Origen de transformación Z\nFija el borde inferior como punto fijo de rotaciones y escalados.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Estilo de transformación",
+   "parrafos": [
+    "Permite que los hijos conserven su posición en el espacio tridimensional, necesario para volteos con profundidad."
+   ],
+   "texto": "Estilo de transformación\nPermite que los hijos conserven su posición en el espacio tridimensional, necesario para volteos con profundidad.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Caja de transformación",
+   "parrafos": [
+    "Define la caja de borde como referencia para calcular las transformaciones."
+   ],
+   "texto": "Caja de transformación\nDefine la caja de borde como referencia para calcular las transformaciones.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Perspectiva",
+   "parrafos": [
+    "Establece una perspectiva de 500px para los hijos 3D; menor valor significa más profundidad."
+   ],
+   "texto": "Perspectiva\nEstablece una perspectiva de 500px para los hijos 3D; menor valor significa más profundidad.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Origen de perspectiva",
+   "parrafos": [
+    "Sitúa el punto de vista de la perspectiva en la parte inferior del elemento."
+   ],
+   "texto": "Origen de perspectiva\nSitúa el punto de vista de la perspectiva en la parte inferior del elemento.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Visibilidad de cara trasera",
+   "parrafos": [
+    "Oculta la cara trasera al girar, imprescindible en tarjetas volteables con frente y reverso."
+   ],
+   "texto": "Visibilidad de cara trasera\nPasa el mouse\nOculta la cara trasera al girar, imprescindible en tarjetas volteables con frente y reverso.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Cambio futuro",
+   "parrafos": [
+    "Avisa al navegador de que la transformación va a cambiar, permitiéndole optimizar el renderizado."
+   ],
+   "texto": "Cambio futuro\nAvisa al navegador de que la transformación va a cambiar, permitiéndole optimizar el renderizado.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 17,
+   "archivo": "17.png",
+   "titulo": "Transiciones",
+   "parrafos": [
+    "Habilita una transición suave en propiedades comunes cuando cambian por hover, foco u otro estado."
+   ],
+   "texto": "Transiciones\nHabilita una transición suave en propiedades comunes cuando cambian por hover, foco u otro estado.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 18,
+   "archivo": "18.png",
+   "titulo": "Propiedad de transición",
+   "parrafos": [
+    "Limita la transición a propiedades de color: el color cambia suave, pero la escala salta."
+   ],
+   "texto": "Propiedad de transición\nLimita la transición a propiedades de color: el color cambia suave, pero la escala salta.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 19,
+   "archivo": "19.png",
+   "titulo": "Duración de transición",
+   "parrafos": [
+    "Hace que la transición dure quinientos milisegundos, un ritmo moderado y claramente perceptible."
+   ],
+   "texto": "Duración de transición\nHace que la transición dure quinientos milisegundos, un ritmo moderado y claramente perceptible.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 20,
+   "archivo": "20.png",
+   "titulo": "Función de temporización",
+   "parrafos": [
+    "Aplica una curva que empieza lenta y gana velocidad hasta el final, con sensación de aceleración."
+   ],
+   "texto": "Función de temporización\nAplica una curva que empieza lenta y gana velocidad hasta el final, con sensación de aceleración.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 21,
+   "archivo": "21.png",
+   "titulo": "Retraso de transición",
+   "parrafos": [
+    "Hace que la transición espere doscientos milisegundos antes de empezar, útil para escalonar efectos."
+   ],
+   "texto": "Retraso de transición\nHace que la transición espere doscientos milisegundos antes de empezar, útil para escalonar efectos.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 22,
+   "archivo": "22.png",
+   "titulo": "Animaciones",
+   "parrafos": [
+    "Hace girar el elemento 360 grados en bucle infinito, típico de indicadores de carga."
+   ],
+   "texto": "Animaciones\nHace girar el elemento 360 grados en bucle infinito, típico de indicadores de carga.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 23,
+   "archivo": "23.png",
+   "titulo": "Nombre de la animación",
+   "parrafos": [
+    "Aplica un @keyframes propio llamado wiggle con duración de un segundo y repetición infinita."
+   ],
+   "texto": "Nombre de la animación\nAplica un @keyframes propio llamado wiggle con duración de un segundo y repetición infinita.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 24,
+   "archivo": "24.png",
+   "titulo": "Duración de la animación",
+   "parrafos": [
+    "Reutiliza la animación spin con duración de 0.3 segundos y velocidad constante, mucho más rápida."
+   ],
+   "texto": "Duración de la animación\nReutiliza la animación spin con duración de 0.3 segundos y velocidad constante, mucho más rápida.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 25,
+   "archivo": "25.png",
+   "titulo": "Retraso de la animación",
+   "parrafos": [
+    "Retrasa medio segundo el inicio de la animación, para coordinar varios elementos."
+   ],
+   "texto": "Retraso de la animación\nRetrasa medio segundo el inicio de la animación, para coordinar varios elementos.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 26,
+   "archivo": "26.png",
+   "titulo": "Cuenta de iteraciones",
+   "parrafos": [
+    "Repite la animación sin fin, en lugar de ejecutarla una sola vez."
+   ],
+   "texto": "Cuenta de iteraciones\nRepite la animación sin fin, en lugar de ejecutarla una sola vez.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 27,
+   "archivo": "27.png",
+   "titulo": "Dirección de la animación",
+   "parrafos": [
+    "Hace avanzar y retroceder la animación en cada ciclo, con movimiento de ida y vuelta."
+   ],
+   "texto": "Dirección de la animación\nHace avanzar y retroceder la animación en cada ciclo, con movimiento de ida y vuelta.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 28,
+   "archivo": "28.png",
+   "titulo": "Modo de relleno",
+   "parrafos": [
+    "Mantiene los estilos del último fotograma al terminar la animación."
+   ],
+   "texto": "Modo de relleno\nMantiene los estilos del último fotograma al terminar la animación.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 29,
+   "archivo": "29.png",
+   "titulo": "Estado de reproducción",
+   "parrafos": [
+    "Detiene la animación en su fotograma actual, pudiendo reanudarse después."
+   ],
+   "texto": "Estado de reproducción\nDetiene la animación en su fotograma actual, pudiendo reanudarse después.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 30,
+   "archivo": "30.png",
+   "titulo": "Temporización de animación",
+   "parrafos": [
+    "Define una curva rápida al inicio y lenta al final, con un cierre suave."
+   ],
+   "texto": "Temporización de animación\nDefine una curva rápida al inicio y lenta al final, con un cierre suave.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 31,
+   "archivo": "31.png",
+   "titulo": "Animación de giro/pulso",
+   "parrafos": [
+    "Alterna suavemente la opacidad en bucle infinito, usada en esqueletos de carga."
+   ],
+   "texto": "Animación de giro/pulso\nAlterna suavemente la opacidad en bucle infinito, usada en esqueletos de carga.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 32,
+   "archivo": "32.png",
+   "titulo": "Animación de rebote",
+   "parrafos": [
+    "Hace saltar el elemento arriba y abajo con un rebote natural, ideal para llamar la atención."
+   ],
+   "texto": "Animación de rebote\nHace saltar el elemento arriba y abajo con un rebote natural, ideal para llamar la atención.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 33,
+   "archivo": "33.png",
+   "titulo": "Animación de ping",
+   "parrafos": [
+    "Crea una onda que crece mientras se desvanece, muy usada para notificaciones y actividad en tiempo real."
+   ],
+   "texto": "Animación de ping\nCrea una onda que crece mientras se desvanece, muy usada para notificaciones y actividad en tiempo real.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 34,
+   "archivo": "34.png",
+   "titulo": "Animación de escala",
+   "parrafos": [
+    "Personalizada definida en @theme: escala el elemento en el eje vertical."
+   ],
+   "texto": "Animación de escala\nPersonalizada definida en @theme: escala el elemento en el eje vertical.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 35,
+   "archivo": "35.png",
+   "titulo": "Sin animación",
+   "parrafos": [
+    "Elimina cualquier animación aplicada, útil para desactivarla en ciertos breakpoints o con movimiento reducido."
+   ],
+   "texto": "Sin animación\nElimina cualquier animación aplicada, útil para desactivarla en ciertos breakpoints o con movimiento reducido.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 36,
+   "archivo": "36.png",
+   "titulo": "Animación inversa",
+   "parrafos": [
+    "Reproduce la animación en sentido inverso, del último fotograma al primero."
+   ],
+   "texto": "Animación inversa\nReproduce la animación en sentido inverso, del último fotograma al primero.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 37,
+   "archivo": "37.png",
+   "titulo": "Zoom",
+   "parrafos": [
+    "Personalizada: el elemento aparece creciendo desde un tamaño menor hasta el normal."
+   ],
+   "texto": "Zoom\nPersonalizada: el elemento aparece creciendo desde un tamaño menor hasta el normal.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 38,
+   "archivo": "38.png",
+   "titulo": "Deslizamiento",
+   "parrafos": [
+    "Personalizada: el elemento se desliza hacia arriba hasta su posición final."
+   ],
+   "texto": "Deslizamiento\nPersonalizada: el elemento se desliza hacia arriba hasta su posición final.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 39,
+   "archivo": "39.png",
+   "titulo": "Desvanecimiento",
+   "parrafos": [
+    "Personalizada: el elemento pasa de transparente a opaco de forma progresiva."
+   ],
+   "texto": "Desvanecimiento\nPersonalizada: el elemento pasa de transparente a opaco de forma progresiva.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 40,
+   "archivo": "40.png",
+   "titulo": "Rotación animada",
+   "parrafos": [
+    "Personalizada: el elemento rota hasta cuarenta y cinco grados durante la animación."
+   ],
+   "texto": "Rotación animada\nPersonalizada: el elemento rota hasta cuarenta y cinco grados durante la animación.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 41,
+   "archivo": "41.png",
+   "titulo": "Deslizamiento y desvanecimiento",
+   "parrafos": [
+    "Personalizada: combina un deslizamiento hacia arriba con un desvanecimiento de entrada."
+   ],
+   "texto": "Deslizamiento y desvanecimiento\nPersonalizada: combina un deslizamiento hacia arriba con un desvanecimiento de entrada.",
+   "ancho": 293,
+   "alto": 306
+  },
+  {
+   "n": 42,
+   "archivo": "42.png",
+   "titulo": "Rebote y escala",
+   "parrafos": [
+    "Personalizada: combina un rebote con una reducción de escala del elemento."
+   ],
+   "texto": "Rebote y escala\nPersonalizada: combina un rebote con una reducción de escala del elemento.",
+   "ancho": 293,
+   "alto": 306
+  },
+  {
+   "n": 43,
+   "archivo": "43.png",
+   "titulo": "Volteo",
+   "parrafos": [
+    "Personalizada: voltea el elemento sobre su eje horizontal, como una tarjeta que gira."
+   ],
+   "texto": "Volteo\nPersonalizada: voltea el elemento sobre su eje horizontal, como una tarjeta que gira.",
+   "ancho": 293,
+   "alto": 306
+  },
+  {
+   "n": 44,
+   "archivo": "44.png",
+   "titulo": "Pulso lento",
+   "parrafos": [
+    "Se logra con animate-pulse más una duración personalizada, obteniendo un pulso más lento."
+   ],
+   "texto": "Pulso lento\nSe logra con animate-pulse más una duración personalizada, obteniendo un pulso más lento.",
+   "ancho": 293,
+   "alto": 306
+  },
+  {
+   "n": 45,
+   "archivo": "45.png",
+   "titulo": "Temblor",
+   "parrafos": [
+    "Personalizada: balanceo o temblor lateral con ritmo lento."
+   ],
+   "texto": "Temblor\nPersonalizada: balanceo o temblor lateral con ritmo lento.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 46,
+   "archivo": "46.png",
+   "titulo": "Parpadeo",
+   "parrafos": [
+    "Personalizada: parpadeo de opacidad con ritmo lento."
+   ],
+   "texto": "Parpadeo\nPersonalizada: parpadeo de opacidad con ritmo lento.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 47,
+   "archivo": "47.png",
+   "titulo": "Deslizamiento y rebote",
+   "parrafos": [
+    "Personalizada: se desliza hacia arriba terminando con un pequeño rebote."
+   ],
+   "texto": "Deslizamiento y rebote\nPersonalizada: se desliza hacia arriba terminando con un pequeño rebote.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 48,
+   "archivo": "48.png",
+   "titulo": "Latido",
+   "parrafos": [
+    "Personalizada: efecto de latido que agranda y reduce el elemento lentamente."
+   ],
+   "texto": "Latido\nPersonalizada: efecto de latido que agranda y reduce el elemento lentamente.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 49,
+   "archivo": "49.png",
+   "titulo": "Goma",
+   "parrafos": [
+    "Personalizada: efecto de goma elástica que estira y encoge el elemento lentamente."
+   ],
+   "texto": "Goma\nPersonalizada: efecto de goma elástica que estira y encoge el elemento lentamente.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 50,
+   "archivo": "50.png",
+   "titulo": "Sacudida",
+   "parrafos": [
+    "Personalizada: sacudida lateral que imita un gesto de negación, en versión lenta."
+   ],
+   "texto": "Sacudida\nPersonalizada: sacudida lateral que imita un gesto de negación, en versión lenta.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 51,
+   "archivo": "51.png",
+   "titulo": "Gelatina",
+   "parrafos": [
+    "Personalizada: deformación ondulante como gelatina, con ritmo lento."
+   ],
+   "texto": "Gelatina\nPersonalizada: deformación ondulante como gelatina, con ritmo lento.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 52,
+   "archivo": "52.png",
+   "titulo": "Tada",
+   "parrafos": [
+    "Personalizada: efecto tada que escala y balancea el elemento para llamar la atención."
+   ],
+   "texto": "Tada\nPersonalizada: efecto tada que escala y balancea el elemento para llamar la atención.",
+   "ancho": 293,
+   "alto": 281
+  },
+  {
+   "n": 53,
+   "archivo": "53.png",
+   "titulo": "Rebote desde la izquierda",
+   "parrafos": [
+    "Personalizada: entra rebotando desde la izquierda con ritmo lento."
+   ],
+   "texto": "Rebote desde la izquierda\nPersonalizada: entra rebotando desde la izquierda con ritmo lento.",
+   "ancho": 293,
+   "alto": 260
+  },
+  {
+   "n": 54,
+   "archivo": "54.png",
+   "titulo": "Rebote desde la derecha",
+   "parrafos": [
+    "Personalizada: entra rebotando desde la derecha con ritmo lento."
+   ],
+   "texto": "Rebote desde la derecha\nPersonalizada: entra rebotando desde la derecha con ritmo lento.",
+   "ancho": 293,
+   "alto": 260
+  },
+  {
+   "n": 55,
+   "archivo": "55.png",
+   "titulo": "Rebote hacia arriba",
+   "parrafos": [
+    "Personalizada: entra rebotando desde abajo hacia arriba con ritmo lento."
+   ],
+   "texto": "Rebote hacia arriba\nPersonalizada: entra rebotando desde abajo hacia arriba con ritmo lento.",
+   "ancho": 293,
+   "alto": 260
+  },
+  {
+   "n": 56,
+   "archivo": "56.png",
+   "titulo": "Rebote hacia abajo",
+   "parrafos": [
+    "Personalizada: entra rebotando desde arriba hacia abajo con ritmo lento."
+   ],
+   "texto": "Rebote hacia abajo\nPersonalizada: entra rebotando desde arriba hacia abajo con ritmo lento.",
+   "ancho": 293,
+   "alto": 260
+  },
+  {
+   "n": 57,
+   "archivo": "57.png",
+   "titulo": "Desvanecimiento desde la izquierda",
+   "parrafos": [
+    "Personalizada: aparece desvaneciéndose desde la izquierda con ritmo lento."
+   ],
+   "texto": "Desvanecimiento desde la izquierda\nPersonalizada: aparece desvaneciéndose desde la izquierda con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 58,
+   "archivo": "58.png",
+   "titulo": "Desvanecimiento desde la derecha",
+   "parrafos": [
+    "Personalizada: aparece desvaneciéndose desde la derecha con ritmo lento."
+   ],
+   "texto": "Desvanecimiento desde la derecha\nPersonalizada: aparece desvaneciéndose desde la derecha con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 59,
+   "archivo": "59.png",
+   "titulo": "Desvanecimiento hacia arriba",
+   "parrafos": [
+    "Personalizada: aparece desvaneciéndose desde abajo hacia arriba con ritmo lento."
+   ],
+   "texto": "Desvanecimiento hacia arriba\nPersonalizada: aparece desvaneciéndose desde abajo hacia arriba con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 60,
+   "archivo": "60.png",
+   "titulo": "Desvanecimiento hacia abajo",
+   "parrafos": [
+    "Personalizada: aparece desvaneciéndose desde arriba hacia abajo con ritmo lento."
+   ],
+   "texto": "Desvanecimiento hacia abajo\nPersonalizada: aparece desvaneciéndose desde arriba hacia abajo con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 61,
+   "archivo": "61.png",
+   "titulo": "Deslizamiento desde la izquierda",
+   "parrafos": [
+    "Personalizada: entra deslizándose desde la izquierda con ritmo lento."
+   ],
+   "texto": "Deslizamiento desde la izquierda\nPersonalizada: entra deslizándose desde la izquierda con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 62,
+   "archivo": "62.png",
+   "titulo": "Deslizamiento desde la derecha",
+   "parrafos": [
+    "Personalizada: entra deslizándose desde la derecha con ritmo lento."
+   ],
+   "texto": "Deslizamiento desde la derecha\nPersonalizada: entra deslizándose desde la derecha con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 63,
+   "archivo": "63.png",
+   "titulo": "Deslizamiento hacia arriba",
+   "parrafos": [
+    "Personalizada: entra deslizándose hacia arriba con ritmo lento."
+   ],
+   "texto": "Deslizamiento hacia arriba\nPersonalizada: entra deslizándose hacia arriba con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  },
+  {
+   "n": 64,
+   "archivo": "64.png",
+   "titulo": "Deslizamiento hacia abajo",
+   "parrafos": [
+    "Personalizada: entra deslizándose hacia abajo con ritmo lento."
+   ],
+   "texto": "Deslizamiento hacia abajo\nPersonalizada: entra deslizándose hacia abajo con ritmo lento.",
+   "ancho": 293,
+   "alto": 285
+  }
+ ]
+}
