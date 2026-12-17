@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-labelledby="t">
+  <title id="t">Capas apiladas con z-index</title>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 14px; fill: #fff; }
+  </style>
+  <defs>
+    <filter id="s" x="-10%" y="-10%" width="125%" height="135%">
+      <feDropShadow dx="0" dy="5" stdDeviation="5" flood-color="#725746" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <g filter="url(#s)">
+    <rect x="260" y="40" width="240" height="150" rx="14" fill="#D9B99B"/>
+    <text x="276" y="66" style="fill:#725746">z-0</text>
+    <rect x="300" y="70" width="240" height="150" rx="14" fill="#EBCDB5"/>
+    <text x="316" y="96" style="fill:#725746">z-10</text>
+    <rect x="340" y="100" width="240" height="150" rx="14" fill="#E8A9A0"/>
+    <text x="356" y="126">z-20</text>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;40 -24;0 0" dur="4s" repeatCount="indefinite"/>
+      <rect x="380" y="130" width="240" height="120" rx="14" fill="#A66F4F"/>
+      <text x="396" y="156">z-30 · absolute</text>
+    </g>
+  </g>
+</svg>

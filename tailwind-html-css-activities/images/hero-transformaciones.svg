@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-labelledby="t">
+  <title id="t">Rotar, escalar, sesgar y trasladar</title>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 13px; fill: #765447; text-anchor: middle; }
+  </style>
+  <!-- rotate -->
+  <g transform="translate(110 120)">
+    <rect x="-35" y="-35" width="70" height="70" rx="10" fill="#EFAF9B">
+      <animateTransform attributeName="transform" type="rotate" values="0;360" dur="5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="110" y="220">rotate</text>
+  <!-- scale -->
+  <g transform="translate(255 120)">
+    <rect x="-35" y="-35" width="70" height="70" rx="10" fill="#D98F7D">
+      <animateTransform attributeName="transform" type="scale" values="1;1.6;1" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="255" y="220">scale</text>
+  <!-- skew -->
+  <g transform="translate(400 120)">
+    <rect x="-35" y="-35" width="70" height="70" rx="10" fill="#F5D58B">
+      <animateTransform attributeName="transform" type="skewX" values="0;-25;25;0" dur="3.5s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="400" y="220">skew</text>
+  <!-- translate -->
+  <g transform="translate(545 120)">
+    <rect x="-35" y="-35" width="70" height="70" rx="10" fill="#F3C9B5">
+      <animateTransform attributeName="transform" type="translate" values="-30 0;30 0;-30 0" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="545" y="220">translate</text>
+  <!-- combinada -->
+  <g transform="translate(690 120)">
+    <rect x="-35" y="-35" width="70" height="70" rx="10" fill="#B87552">
+      <animateTransform attributeName="transform" type="rotate" values="0;45;0" dur="3s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <text x="690" y="220">rotate-45</text>
+</svg>

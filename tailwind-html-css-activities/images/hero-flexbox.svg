@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 280" role="img" aria-labelledby="t">
+  <title id="t">Contenedor flex y cuadrícula grid</title>
+  <style>
+    text { font-family: ui-monospace, Consolas, monospace; font-size: 13px; fill: #62516F; }
+  </style>
+  <!-- flex -->
+  <rect x="50" y="40" width="320" height="170" rx="12" fill="#C6A9E5"/>
+  <rect x="64" y="64" width="80" height="122" rx="8" fill="#F4C9E8">
+    <animate attributeName="width" values="80;140;80" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="154" y="64" width="80" height="122" rx="8" fill="#F4C9E8">
+    <animate attributeName="x" values="154;214;154" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="244" y="64" width="80" height="122" rx="8" fill="#D5B8F0">
+    <animate attributeName="x" values="244;304;244" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="width" values="80;50;80" dur="4s" repeatCount="indefinite"/>
+  </rect>
+  <text x="50" y="240">display: flex</text>
+  <!-- grid -->
+  <rect x="430" y="40" width="320" height="170" rx="12" fill="#C6A9E5"/>
+  <g fill="#F4C9E8">
+    <rect x="444" y="56" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin="0s" repeatCount="indefinite"/></rect>
+    <rect x="546" y="56" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin=".25s" repeatCount="indefinite"/></rect>
+    <rect x="648" y="56" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin=".5s" repeatCount="indefinite"/></rect>
+    <rect x="444" y="130" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin=".75s" repeatCount="indefinite"/></rect>
+    <rect x="546" y="130" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin="1s" repeatCount="indefinite"/></rect>
+    <rect x="648" y="130" width="92" height="64" rx="8"><animate attributeName="opacity" values="1;.4;1" dur="3s" begin="1.25s" repeatCount="indefinite"/></rect>
+  </g>
+  <text x="430" y="240">display: grid</text>
+</svg>
