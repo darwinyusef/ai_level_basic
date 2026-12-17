@@ -1,0 +1,492 @@
+{
+ "modulo": "posicion",
+ "titulo": "Posición e interacción",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Posición static",
+   "parrafos": [
+    "Posición por defecto. Ignora top, right, bottom, left y z-index.",
+    "Posición estática"
+   ],
+   "texto": "Posición static\nPosición por defecto. Ignora top, right, bottom, left y z-index.\nPosición estática",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Posición relative",
+   "parrafos": [
+    "Se desplaza desde su lugar original sin afectar a los demás.",
+    "Posición relativa"
+   ],
+   "texto": "Posición relative\nSe desplaza desde su lugar original sin afectar a los demás.\nPosición relativa",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Posición absolute",
+   "parrafos": [
+    "Ubica un elemento respecto a su contenedor posicionado.",
+    "Absoluto dentro de un padre relative"
+   ],
+   "texto": "Posición absolute\nUbica un elemento respecto a su contenedor posicionado.\nAbsoluto dentro de un padre relative",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Posición sticky",
+   "parrafos": [
+    "El elemento permanece pegado al llegar a una posición durante el desplazamiento.",
+    "Me quedo pegado arriba al hacer scroll"
+   ],
+   "texto": "Posición sticky\nEl elemento permanece pegado al llegar a una posición durante el desplazamiento.\nMe quedo pegado arriba al hacer scroll\nContenido largo",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Arriba",
+   "parrafos": [
+    "Coloca un elemento en la parte superior de su contenedor.",
+    "top-0"
+   ],
+   "texto": "Arriba\nColoca un elemento en la parte superior de su contenedor.\ntop-0",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Derecha",
+   "parrafos": [
+    "Coloca un elemento en el extremo derecho de su contenedor.",
+    "right-0"
+   ],
+   "texto": "Derecha\nColoca un elemento en el extremo derecho de su contenedor.\nright-0",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Abajo",
+   "parrafos": [
+    "Coloca un elemento en la parte inferior de su contenedor.",
+    "bottom-0"
+   ],
+   "texto": "Abajo\nColoca un elemento en la parte inferior de su contenedor.\nbottom-0",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Izquierda",
+   "parrafos": [
+    "Coloca un elemento en el extremo izquierdo de su contenedor.",
+    "left-0"
+   ],
+   "texto": "Izquierda\nColoca un elemento en el extremo izquierdo de su contenedor.\nleft-0",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Los 4 lados (inset)",
+   "parrafos": [
+    "Permite ocupar todo el espacio del contenedor posicionado.",
+    "inset-0 cubre todo el padre"
+   ],
+   "texto": "Los 4 lados (inset)\nPermite ocupar todo el espacio del contenedor posicionado.\ninset-0 cubre todo el padre",
+   "ancho": 397,
+   "alto": 306
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Eje horizontal (inset-x)",
+   "parrafos": [
+    "Ocupa todo el ancho del contenedor.",
+    "inset-x-0 ocupa todo el ancho"
+   ],
+   "texto": "Eje horizontal (inset-x)\nOcupa todo el ancho del contenedor.\ninset-x-0 ocupa todo el ancho",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Eje vertical (inset-y)",
+   "parrafos": [
+    "Ocupa toda la altura del contenedor.",
+    "inset-y-0 ocupa todo el alto"
+   ],
+   "texto": "Eje vertical (inset-y)\nOcupa toda la altura del contenedor.\ninset-y-0 ocupa todo el alto",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Eje horizontal automático",
+   "parrafos": [
+    "Establece automáticamente la posición horizontal.",
+    "inset-x-auto"
+   ],
+   "texto": "Eje horizontal automático\nEstablece automáticamente la posición horizontal.\ninset-x-auto",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Eje vertical automático",
+   "parrafos": [
+    "Establece automáticamente la posición vertical.",
+    "inset-y-auto"
+   ],
+   "texto": "Eje vertical automático\nEstablece automáticamente la posición vertical.\ninset-y-auto",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Índice z",
+   "parrafos": [
+    "Controla qué elemento aparece delante de otro."
+   ],
+   "texto": "Índice z\nControla qué elemento aparece delante de otro.\nz-10\nz-0",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Flotante",
+   "parrafos": [
+    "Permite que el texto rodee un elemento flotante.",
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum."
+   ],
+   "texto": "Flotante\nPermite que el texto rodee un elemento flotante.\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum.",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Limpiar flotantes",
+   "parrafos": [
+    "Evita que un elemento se ubique junto a un elemento flotante.",
+    "Este párrafo usa clear-left y baja debajo del elemento flotante."
+   ],
+   "texto": "Limpiar flotantes\nEvita que un elemento se ubique junto a un elemento flotante.\nEste párrafo usa clear-left y baja debajo del elemento flotante.",
+   "ancho": 397,
+   "alto": 286
+  },
+  {
+   "n": 17,
+   "archivo": "17.png",
+   "titulo": "Mostrar/ocultar",
+   "parrafos": [
+    "El elemento oculto no ocupa espacio en el documento.",
+    "Este texto está oculto y no ocupa espacio",
+    "El párrafo oculto no ocupa lugar (display: none)."
+   ],
+   "texto": "Mostrar/ocultar\nEl elemento oculto no ocupa espacio en el documento.\nEl párrafo oculto no ocupa lugar (display: none).",
+   "ancho": 397,
+   "alto": 286
+  },
+  {
+   "n": 18,
+   "archivo": "18.png",
+   "titulo": "Visibilidad",
+   "parrafos": [
+    "Permite ocultar un elemento sin eliminar el espacio que ocupa.",
+    "",
+    "Visible"
+   ],
+   "texto": "Visibilidad\nPermite ocultar un elemento sin eliminar el espacio que ocupa.\nVisible",
+   "ancho": 397,
+   "alto": 286
+  },
+  {
+   "n": 19,
+   "archivo": "19.png",
+   "titulo": "Desbordamiento",
+   "parrafos": [
+    "Oculta el contenido que sobrepasa los límites del contenedor."
+   ],
+   "texto": "Desbordamiento\nOculta el contenido que sobrepasa los límites del contenedor.\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 20,
+   "archivo": "20.png",
+   "titulo": "Desbordamiento horizontal",
+   "parrafos": [
+    "Controla el contenido que se desborda horizontalmente.",
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum."
+   ],
+   "texto": "Desbordamiento horizontal\nControla el contenido que se desborda horizontalmente.\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 21,
+   "archivo": "21.png",
+   "titulo": "Desbordamiento vertical",
+   "parrafos": [
+    "Controla el contenido que se desborda verticalmente."
+   ],
+   "texto": "Desbordamiento vertical\nControla el contenido que se desborda verticalmente.\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 22,
+   "archivo": "22.png",
+   "titulo": "Desplazamiento excesivo",
+   "parrafos": [
+    "Permite que el desplazamiento continúe hacia la página al llegar al límite."
+   ],
+   "texto": "Desplazamiento excesivo\nPermite que el desplazamiento continúe hacia la página al llegar al límite.\noverscroll-auto: al llegar al final, el scroll pasa a la página.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 23,
+   "archivo": "23.png",
+   "titulo": "Desplazamiento excesivo horizontal",
+   "parrafos": [
+    "Controla el desplazamiento excesivo en el eje horizontal."
+   ],
+   "texto": "Desplazamiento excesivo horizontal\nControla el desplazamiento excesivo en el eje horizontal.\noverscroll-x-auto: desplázame horizontalmente.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 24,
+   "archivo": "24.png",
+   "titulo": "Desplazamiento excesivo vertical",
+   "parrafos": [
+    "Controla el desplazamiento excesivo en el eje vertical."
+   ],
+   "texto": "Desplazamiento excesivo vertical\nControla el desplazamiento excesivo en el eje vertical.\noverscroll-y-auto: desplázame verticalmente.",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 25,
+   "archivo": "25.png",
+   "titulo": "Comportamiento de scroll",
+   "parrafos": [
+    "Activa un desplazamiento suave al navegar dentro del contenedor.",
+    "Destino"
+   ],
+   "texto": "Comportamiento de scroll\nActiva un desplazamiento suave al navegar dentro del contenedor.\nIr al final (scroll suave)\nDestino",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 26,
+   "archivo": "26.png",
+   "titulo": "Tipo de snap",
+   "parrafos": [
+    "Permite ajustar el desplazamiento a posiciones específicas."
+   ],
+   "texto": "Tipo de snap\nPermite ajustar el desplazamiento a posiciones específicas.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 27,
+   "archivo": "27.png",
+   "titulo": "Alineación del snap",
+   "parrafos": [
+    "Alinea cada elemento al inicio del área de desplazamiento."
+   ],
+   "texto": "Alineación del snap\nAlinea cada elemento al inicio del área de desplazamiento.\n1 (snap-start)\n2 (snap-start)\n3 (snap-start)",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 28,
+   "archivo": "28.png",
+   "titulo": "Relleno de scroll",
+   "parrafos": [
+    "Agrega espacio interno alrededor del área de desplazamiento."
+   ],
+   "texto": "Relleno de scroll\nAgrega espacio interno alrededor del área de desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 29,
+   "archivo": "29.png",
+   "titulo": "Relleno de scroll superior",
+   "parrafos": [
+    "Agrega espacio interno en la parte superior del desplazamiento."
+   ],
+   "texto": "Relleno de scroll superior\nAgrega espacio interno en la parte superior del desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 30,
+   "archivo": "30.png",
+   "titulo": "Relleno de scroll derecho",
+   "parrafos": [
+    "Agrega espacio interno en el lado derecho del desplazamiento."
+   ],
+   "texto": "Relleno de scroll derecho\nAgrega espacio interno en el lado derecho del desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 31,
+   "archivo": "31.png",
+   "titulo": "Relleno de scroll inferior",
+   "parrafos": [
+    "Agrega espacio interno en la parte inferior del desplazamiento."
+   ],
+   "texto": "Relleno de scroll inferior\nAgrega espacio interno en la parte inferior del desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 32,
+   "archivo": "32.png",
+   "titulo": "Relleno de scroll izquierdo",
+   "parrafos": [
+    "Agrega espacio interno en el lado izquierdo del desplazamiento."
+   ],
+   "texto": "Relleno de scroll izquierdo\nAgrega espacio interno en el lado izquierdo del desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 33,
+   "archivo": "33.png",
+   "titulo": "Margen de scroll",
+   "parrafos": [
+    "Agrega un margen alrededor de los elementos durante el ajuste del desplazamiento."
+   ],
+   "texto": "Margen de scroll\nAgrega un margen alrededor de los elementos durante el ajuste del desplazamiento.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 34,
+   "archivo": "34.png",
+   "titulo": "Margen de scroll superior",
+   "parrafos": [
+    "Agrega un margen en la parte superior del elemento durante el ajuste."
+   ],
+   "texto": "Margen de scroll superior\nAgrega un margen en la parte superior del elemento durante el ajuste.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 35,
+   "archivo": "35.png",
+   "titulo": "Margen de scroll derecho",
+   "parrafos": [
+    "Agrega un margen en el lado derecho del elemento durante el ajuste."
+   ],
+   "texto": "Margen de scroll derecho\nAgrega un margen en el lado derecho del elemento durante el ajuste.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 36,
+   "archivo": "36.png",
+   "titulo": "Margen de scroll inferior",
+   "parrafos": [
+    "Agrega un margen en la parte inferior del elemento durante el ajuste."
+   ],
+   "texto": "Margen de scroll inferior\nAgrega un margen en la parte inferior del elemento durante el ajuste.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 37,
+   "archivo": "37.png",
+   "titulo": "Margen de scroll izquierdo",
+   "parrafos": [
+    "Agrega un margen en el lado izquierdo del elemento durante el ajuste."
+   ],
+   "texto": "Margen de scroll izquierdo\nAgrega un margen en el lado izquierdo del elemento durante el ajuste.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 216
+  },
+  {
+   "n": 38,
+   "archivo": "38.png",
+   "titulo": "Eventos del puntero",
+   "parrafos": [
+    "Desactiva los eventos del puntero sobre un elemento."
+   ],
+   "texto": "Eventos del puntero\nDesactiva los eventos del puntero sobre un elemento.\nNo puedes hacer clic",
+   "ancho": 397,
+   "alto": 216
+  },
+  {
+   "n": 39,
+   "archivo": "39.png",
+   "titulo": "Cambiar tamaño",
+   "parrafos": [
+    "Controla si un usuario puede cambiar el tamaño de un elemento."
+   ],
+   "texto": "Cambiar tamaño\nControla si un usuario puede cambiar el tamaño de un elemento.",
+   "ancho": 397,
+   "alto": 216
+  },
+  {
+   "n": 40,
+   "archivo": "40.png",
+   "titulo": "Cursor",
+   "parrafos": [
+    "Cambia la apariencia del cursor al pasar sobre un elemento.",
+    "Pasa el mouse por aquí para ver la mano."
+   ],
+   "texto": "Cursor\nCambia la apariencia del cursor al pasar sobre un elemento.\nPasa el mouse por aquí para ver la mano.",
+   "ancho": 397,
+   "alto": 194
+  },
+  {
+   "n": 41,
+   "archivo": "41.png",
+   "titulo": "Selección del usuario",
+   "parrafos": [
+    "Evita que el usuario pueda seleccionar el texto.",
+    "Este texto no se puede seleccionar."
+   ],
+   "texto": "Selección del usuario\nEvita que el usuario pueda seleccionar el texto.\nEste texto no se puede seleccionar.",
+   "ancho": 397,
+   "alto": 194
+  },
+  {
+   "n": 42,
+   "archivo": "42.png",
+   "titulo": "Acción táctil",
+   "parrafos": [
+    "Desactiva los gestos táctiles sobre un elemento.",
+    "touch-none desactiva gestos táctiles (scroll, zoom) sobre este elemento en pantallas táctiles."
+   ],
+   "texto": "Acción táctil\nDesactiva los gestos táctiles sobre un elemento.\ntouch-none desactiva gestos táctiles (scroll, zoom) sobre este elemento en pantallas táctiles.",
+   "ancho": 397,
+   "alto": 194
+  }
+ ]
+}

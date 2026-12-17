@@ -1,0 +1,270 @@
+{
+ "modulo": "tipografiaytexto",
+ "titulo": "Tipografía y texto",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Color del texto",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Color del texto\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Sombra de texto",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Sombra de texto\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Alineación de texto",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Alineación de texto\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Alinear última línea",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Alinear última línea\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Método de justificado",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Método de justificado\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Decoración de texto",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Decoración de texto\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Color de la decoración",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Color de la decoración\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Estilo de decoración",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Estilo de decoración\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Grosor de decoración",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Grosor de decoración\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Transformación de texto",
+   "parrafos": [
+    "LOREM IPSUM, DOLOR SIT AMET CONSECTETUR ADIPISICING ELIT. QUISQUAM EXCEPTURI EAQUE QUIDEM SIMILIQUE DOLORIBUS IMPEDIT, QUI IUSTO EST RERUM, MINIMA NIHIL REPUDIANDAE VELIT? EOS, SIMILIQUE REICIENDIS QUOD DOLORUM FACILIS ASPERIORES."
+   ],
+   "texto": "Transformación de texto\nLOREM IPSUM, DOLOR SIT AMET CONSECTETUR ADIPISICING ELIT. QUISQUAM EXCEPTURI EAQUE QUIDEM SIMILIQUE DOLORIBUS IMPEDIT, QUI IUSTO EST RERUM, MINIMA NIHIL REPUDIANDAE VELIT? EOS, SIMILIQUE REICIENDIS QUOD DOLORUM FACILIS ASPERIORES.",
+   "ancho": 403,
+   "alto": 218
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Desbordamiento del texto",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Desbordamiento del texto\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 218
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Familia de fuentes (mono)",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Familia de fuentes (mono)\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 218
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Tamaño de fuente",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Tamaño de fuente\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Grosor de fuente",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Grosor de fuente\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Estilo de fuente",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Estilo de fuente\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Espacio entre letras",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Espacio entre letras\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 234
+  },
+  {
+   "n": 17,
+   "archivo": "17.png",
+   "titulo": "Espacio entre palabras",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Espacio entre palabras\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 234
+  },
+  {
+   "n": 18,
+   "archivo": "18.png",
+   "titulo": "Altura de línea",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Altura de línea\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 234
+  },
+  {
+   "n": 19,
+   "archivo": "19.png",
+   "titulo": "Salto de línea",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Salto de línea\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 20,
+   "archivo": "20.png",
+   "titulo": "Salto de palabra",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Salto de palabra\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 21,
+   "archivo": "21.png",
+   "titulo": "División de palabras largas",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "División de palabras largas\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 22,
+   "archivo": "22.png",
+   "titulo": "Separación de sílabas",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Separación de sílabas\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 23,
+   "archivo": "23.png",
+   "titulo": "Alineación vertical",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Alineación vertical\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  },
+  {
+   "n": 24,
+   "archivo": "24.png",
+   "titulo": "Espacio en blanco",
+   "parrafos": [
+    "Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores."
+   ],
+   "texto": "Espacio en blanco\nLorem ipsum, dolor sit amet consectetur adipisicing elit. Quisquam excepturi eaque quidem similique doloribus impedit, qui iusto est rerum, minima nihil repudiandae velit? Eos, similique reiciendis quod dolorum facilis asperiores.",
+   "ancho": 403,
+   "alto": 194
+  }
+ ]
+}
