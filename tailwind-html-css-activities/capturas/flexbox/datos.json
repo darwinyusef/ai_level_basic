@@ -1,0 +1,325 @@
+{
+ "modulo": "flexbox",
+ "titulo": "Flexbox y Grid",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Contenedor flex",
+   "parrafos": [
+    "Convierte el elemento en un contenedor flexible y permite organizar sus elementos hijos."
+   ],
+   "texto": "Contenedor flex\nConvierte el elemento en un contenedor flexible y permite organizar sus elementos hijos.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 266
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Dirección de flex",
+   "parrafos": [
+    "Organiza los elementos en una columna vertical, uno debajo del otro."
+   ],
+   "texto": "Dirección de flex\nOrganiza los elementos en una columna vertical, uno debajo del otro.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 266
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Envoltura de flex",
+   "parrafos": [
+    "Permite que los elementos pasen a otra línea cuando no hay suficiente espacio."
+   ],
+   "texto": "Envoltura de flex\nPermite que los elementos pasen a otra línea cuando no hay suficiente espacio.\n1\n2\n3\n4\n5",
+   "ancho": 397,
+   "alto": 266
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Justificación de contenido",
+   "parrafos": [
+    "Distribuye los elementos dejando el mismo espacio entre ellos, con el primero y el último pegados a los extremos del contenedor."
+   ],
+   "texto": "Justificación de contenido\nDistribuye los elementos dejando el mismo espacio entre ellos, con el primero y el último pegados a los extremos del contenedor.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Centrar elementos",
+   "parrafos": [
+    "Alinea los elementos en el centro del eje transversal del contenedor."
+   ],
+   "texto": "Centrar elementos\nAlinea los elementos en el centro del eje transversal del contenedor.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Alineación individual",
+   "parrafos": [
+    "Centra un elemento individual dentro del espacio disponible de su contenedor."
+   ],
+   "texto": "Alineación individual\nCentra un elemento individual dentro del espacio disponible de su contenedor.\nCentro",
+   "ancho": 397,
+   "alto": 242
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Orden",
+   "parrafos": [
+    "Cambia el orden visual de un elemento dentro de un contenedor flexible o una cuadrícula."
+   ],
+   "texto": "Orden\nCambia el orden visual de un elemento dentro de un contenedor flexible o una cuadrícula.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 298
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Alinear contenido",
+   "parrafos": [
+    "Alinea las filas o columnas de elementos en el centro del contenedor cuando existe espacio disponible."
+   ],
+   "texto": "Alinear contenido\nAlinea las filas o columnas de elementos en el centro del contenedor cuando existe espacio disponible.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 298
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Reducción flexible",
+   "parrafos": [
+    "Evita que un elemento se reduzca cuando el contenedor no tiene suficiente espacio."
+   ],
+   "texto": "Reducción flexible\nEvita que un elemento se reduzca cuando el contenedor no tiene suficiente espacio.\nNo reduce\nElemento",
+   "ancho": 397,
+   "alto": 298
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Crecimiento flexible",
+   "parrafos": [
+    "Permite que un elemento crezca y ocupe el espacio libre disponible en el contenedor."
+   ],
+   "texto": "Crecimiento flexible\nPermite que un elemento crezca y ocupe el espacio libre disponible en el contenedor.\nCrece\nFijo",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Base flexible",
+   "parrafos": [
+    "Establece el tamaño inicial de un elemento flexible antes de distribuir el espacio restante."
+   ],
+   "texto": "Base flexible\nEstablece el tamaño inicial de un elemento flexible antes de distribuir el espacio restante.\n1/4\nOtro",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Contenedor grid",
+   "parrafos": [
+    "Convierte el elemento en una cuadrícula para organizar sus elementos en filas y columnas."
+   ],
+   "texto": "Contenedor grid\nConvierte el elemento en una cuadrícula para organizar sus elementos en filas y columnas.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Columnas de cuadrícula",
+   "parrafos": [
+    "Divide el contenedor en dos columnas del mismo tamaño."
+   ],
+   "texto": "Columnas de cuadrícula\nDivide el contenedor en dos columnas del mismo tamaño.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 290
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Filas de cuadrícula",
+   "parrafos": [
+    "Divide la cuadrícula en tres filas para organizar los elementos verticalmente."
+   ],
+   "texto": "Filas de cuadrícula\nDivide la cuadrícula en tres filas para organizar los elementos verticalmente.\n1\n2\n3\n4\n5\n6",
+   "ancho": 397,
+   "alto": 290
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Columnas automáticas",
+   "parrafos": [
+    "Permite que las columnas creadas automáticamente utilicen su tamaño según el contenido."
+   ],
+   "texto": "Columnas automáticas\nPermite que las columnas creadas automáticamente utilicen su tamaño según el contenido.\nUno\nDos\nTres",
+   "ancho": 397,
+   "alto": 290
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Filas automáticas",
+   "parrafos": [
+    "Permite que las filas creadas automáticamente ajusten su tamaño según el contenido."
+   ],
+   "texto": "Filas automáticas\nPermite que las filas creadas automáticamente ajusten su tamaño según el contenido.\nUno\nDos\nTres",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 17,
+   "archivo": "17.png",
+   "titulo": "Justificación individual",
+   "parrafos": [
+    "Alinea un elemento individual horizontalmente en el centro de su espacio dentro de la cuadrícula."
+   ],
+   "texto": "Justificación individual\nAlinea un elemento individual horizontalmente en el centro de su espacio dentro de la cuadrícula.\nCentro\nOtro",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 18,
+   "archivo": "18.png",
+   "titulo": "Flujo automático",
+   "parrafos": [
+    "Organiza automáticamente los elementos de la cuadrícula en columnas."
+   ],
+   "texto": "Flujo automático\nOrganiza automáticamente los elementos de la cuadrícula en columnas.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 246
+  },
+  {
+   "n": 19,
+   "archivo": "19.png",
+   "titulo": "Columnas automáticas fr",
+   "parrafos": [
+    "Establece que las columnas automáticas ocupen una fracción igual del espacio disponible."
+   ],
+   "texto": "Columnas automáticas fr\nEstablece que las columnas automáticas ocupen una fracción igual del espacio disponible.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 20,
+   "archivo": "20.png",
+   "titulo": "Filas automáticas fr",
+   "parrafos": [
+    "Establece que las filas automáticas ocupen una fracción igual del espacio disponible."
+   ],
+   "texto": "Filas automáticas fr\nEstablece que las filas automáticas ocupen una fracción igual del espacio disponible.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 21,
+   "archivo": "21.png",
+   "titulo": "Espacio entre elementos",
+   "parrafos": [
+    "Agrega un espacio de cuatro unidades entre las filas y columnas de una cuadrícula o elementos flexibles."
+   ],
+   "texto": "Espacio entre elementos\nAgrega un espacio de cuatro unidades entre las filas y columnas de una cuadrícula o elementos flexibles.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 22,
+   "archivo": "22.png",
+   "titulo": "Justificación de elementos",
+   "parrafos": [
+    "Centra horizontalmente los elementos dentro de sus respectivas celdas de la cuadrícula."
+   ],
+   "texto": "Justificación de elementos\nCentra horizontalmente los elementos dentro de sus respectivas celdas de la cuadrícula.\n1\n2",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 23,
+   "archivo": "23.png",
+   "titulo": "Alinear elementos",
+   "parrafos": [
+    "Alinea los elementos al inicio de sus celdas en el eje vertical."
+   ],
+   "texto": "Alinear elementos\nAlinea los elementos al inicio de sus celdas en el eje vertical.\n1\n2",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 24,
+   "archivo": "24.png",
+   "titulo": "Tres columnas",
+   "parrafos": [
+    "Divide el contenedor en tres columnas del mismo tamaño."
+   ],
+   "texto": "Tres columnas\nDivide el contenedor en tres columnas del mismo tamaño.\n1\n2\n3",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 25,
+   "archivo": "25.png",
+   "titulo": "Espacio entre columnas",
+   "parrafos": [
+    "Agrega una separación horizontal de cuatro unidades entre las columnas."
+   ],
+   "texto": "Espacio entre columnas\nAgrega una separación horizontal de cuatro unidades entre las columnas.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 274
+  },
+  {
+   "n": 26,
+   "archivo": "26.png",
+   "titulo": "Espacio entre filas",
+   "parrafos": [
+    "Agrega una separación vertical de cuatro unidades entre las filas."
+   ],
+   "texto": "Espacio entre filas\nAgrega una separación vertical de cuatro unidades entre las filas.\n1\n2\n3\n4",
+   "ancho": 397,
+   "alto": 274
+  },
+  {
+   "n": 27,
+   "archivo": "27.png",
+   "titulo": "Ubicación de contenido",
+   "parrafos": [
+    "Centra el conjunto de elementos de la cuadrícula dentro del espacio disponible del contenedor."
+   ],
+   "texto": "Ubicación de contenido\nCentra el conjunto de elementos de la cuadrícula dentro del espacio disponible del contenedor.\n1\n2",
+   "ancho": 397,
+   "alto": 274
+  },
+  {
+   "n": 28,
+   "archivo": "28.png",
+   "titulo": "Ubicación de elementos",
+   "parrafos": [
+    "Centra los elementos horizontal y verticalmente dentro de sus celdas."
+   ],
+   "texto": "Ubicación de elementos\nCentra los elementos horizontal y verticalmente dentro de sus celdas.\n1\n2",
+   "ancho": 397,
+   "alto": 258
+  },
+  {
+   "n": 29,
+   "archivo": "29.png",
+   "titulo": "Ubicación individual",
+   "parrafos": [
+    "Centra un elemento individual en ambos ejes dentro de su celda de la cuadrícula."
+   ],
+   "texto": "Ubicación individual\nCentra un elemento individual en ambos ejes dentro de su celda de la cuadrícula.\nCentro\nOtro",
+   "ancho": 397,
+   "alto": 258
+  }
+ ]
+}

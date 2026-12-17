@@ -1,0 +1,184 @@
+{
+ "modulo": "espaciado",
+ "titulo": "Espaciado y dimensiones",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Margen",
+   "parrafos": [
+    "Agrega un espacio exterior de 4 unidades alrededor del elemento, separándolo de otros elementos."
+   ],
+   "texto": "Margen\nAgrega un espacio exterior de 4 unidades alrededor del elemento, separándolo de otros elementos.\nm-4",
+   "ancho": 397,
+   "alto": 234
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Margen superior",
+   "parrafos": [
+    "Agrega un espacio exterior en la parte superior del elemento, separándolo de lo que tiene encima."
+   ],
+   "texto": "Margen superior\nAgrega un espacio exterior en la parte superior del elemento, separándolo de lo que tiene encima.\nmt-8",
+   "ancho": 397,
+   "alto": 234
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Margen derecho",
+   "parrafos": [
+    "Agrega un espacio exterior en el lado derecho del elemento."
+   ],
+   "texto": "Margen derecho\nAgrega un espacio exterior en el lado derecho del elemento.\nmr-12\nOtro",
+   "ancho": 397,
+   "alto": 234
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Margen inferior",
+   "parrafos": [
+    "Agrega un espacio exterior debajo del elemento, separándolo del contenido siguiente."
+   ],
+   "texto": "Margen inferior\nAgrega un espacio exterior debajo del elemento, separándolo del contenido siguiente.\nmb-16\nOtro elemento",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Margen izquierdo",
+   "parrafos": [
+    "Agrega un espacio exterior en el lado izquierdo del elemento."
+   ],
+   "texto": "Margen izquierdo\nAgrega un espacio exterior en el lado izquierdo del elemento.\nml-20",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Relleno",
+   "parrafos": [
+    "Agrega espacio interior entre el contenido y los bordes del elemento, en sus cuatro lados."
+   ],
+   "texto": "Relleno\nAgrega espacio interior entre el contenido y los bordes del elemento, en sus cuatro lados.\np-6",
+   "ancho": 397,
+   "alto": 282
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Relleno superior",
+   "parrafos": [
+    "Agrega espacio interior en la parte superior del elemento."
+   ],
+   "texto": "Relleno superior\nAgrega espacio interior en la parte superior del elemento.\npt-10",
+   "ancho": 397,
+   "alto": 194
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Relleno derecho",
+   "parrafos": [
+    "Agrega espacio interior en el lado derecho. En Tailwind v4 se utiliza pr-8."
+   ],
+   "texto": "Relleno derecho\nAgrega espacio interior en el lado derecho. En Tailwind v4 se utiliza pr-8.\npr-8",
+   "ancho": 397,
+   "alto": 194
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Relleno inferior",
+   "parrafos": [
+    "Agrega espacio interior en la parte inferior del elemento. En Tailwind v4 se utiliza pb-12."
+   ],
+   "texto": "Relleno inferior\nAgrega espacio interior en la parte inferior del elemento. En Tailwind v4 se utiliza pb-12.\npb-12",
+   "ancho": 397,
+   "alto": 194
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Relleno izquierdo",
+   "parrafos": [
+    "Agrega espacio interior en el lado izquierdo. En Tailwind v4 se utiliza pl-16."
+   ],
+   "texto": "Relleno izquierdo\nAgrega espacio interior en el lado izquierdo. En Tailwind v4 se utiliza pl-16.\npl-16",
+   "ancho": 397,
+   "alto": 178
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Ancho",
+   "parrafos": [
+    "Establece el ancho del elemento en el cincuenta por ciento del espacio disponible."
+   ],
+   "texto": "Ancho\nEstablece el ancho del elemento en el cincuenta por ciento del espacio disponible.\nw-1/2",
+   "ancho": 397,
+   "alto": 178
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Ancho mínimo",
+   "parrafos": [
+    "Establece un ancho mínimo de 16rem para evitar que el elemento se reduzca demasiado."
+   ],
+   "texto": "Ancho mínimo\nEstablece un ancho mínimo de 16rem para evitar que el elemento se reduzca demasiado.\nmin-w-64",
+   "ancho": 397,
+   "alto": 178
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Ancho máximo",
+   "parrafos": [
+    "Limita el ancho máximo del elemento a 48rem, evitando que crezca demasiado."
+   ],
+   "texto": "Ancho máximo\nLimita el ancho máximo del elemento a 48rem, evitando que crezca demasiado.\nmax-w-3xl",
+   "ancho": 397,
+   "alto": 1038
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Altura",
+   "parrafos": [
+    "Establece una altura fija de 16rem para el elemento."
+   ],
+   "texto": "Altura\nEstablece una altura fija de 16rem para el elemento.\nh-64",
+   "ancho": 397,
+   "alto": 1038
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Altura mínima",
+   "parrafos": [
+    "Establece como altura mínima el tamaño de la pantalla visible."
+   ],
+   "texto": "Altura mínima\nEstablece como altura mínima el tamaño de la pantalla visible.\nmin-h-screen",
+   "ancho": 397,
+   "alto": 1038
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Altura máxima",
+   "parrafos": [
+    "Limita la altura del elemento a 24rem para que no crezca más allá de ese tamaño.",
+    "Contenido de ejemplo para observar el límite de altura.",
+    "Más contenido dentro del elemento."
+   ],
+   "texto": "Altura máxima\nLimita la altura del elemento a 24rem para que no crezca más allá de ese tamaño.\nmax-h-96\nContenido de ejemplo para observar el límite de altura.\nMás contenido dentro del elemento.",
+   "ancho": 397,
+   "alto": 250
+  }
+ ]
+}
