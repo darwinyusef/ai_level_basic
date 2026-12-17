@@ -1,0 +1,445 @@
+{
+ "modulo": "colores",
+ "titulo": "Colores, bordes y efectos visuales",
+ "tarjetas": [
+  {
+   "n": 1,
+   "archivo": "01.png",
+   "titulo": "Color de fondo",
+   "parrafos": [
+    "Aplica el color azul de tono 500 como fondo del elemento, cubriendo toda su caja incluyendo el área del relleno interior."
+   ],
+   "texto": "Color de fondo\nAplica el color azul de tono 500 como fondo del elemento, cubriendo toda su caja incluyendo el área del relleno interior.",
+   "ancho": 403,
+   "alto": 222
+  },
+  {
+   "n": 2,
+   "archivo": "02.png",
+   "titulo": "Color del borde",
+   "parrafos": [
+    "Añade un borde de un píxel y le asigna el color rosa de tono 400."
+   ],
+   "texto": "Color del borde\nAñade un borde de un píxel y le asigna el color rosa de tono 400.",
+   "ancho": 403,
+   "alto": 222
+  },
+  {
+   "n": 3,
+   "archivo": "03.png",
+   "titulo": "Sombra de caja",
+   "parrafos": [
+    "Proyecta una sombra grande alrededor de la caja, dando sensación de elevación, como en las tarjetas."
+   ],
+   "texto": "Sombra de caja\nProyecta una sombra grande alrededor de la caja, dando sensación de elevación, como en las tarjetas.",
+   "ancho": 403,
+   "alto": 222
+  },
+  {
+   "n": 4,
+   "archivo": "04.png",
+   "titulo": "Opacidad",
+   "parrafos": [
+    "Reduce la opacidad del elemento al setenta y cinco por ciento, junto con todo su contenido."
+   ],
+   "texto": "Opacidad\nReduce la opacidad del elemento al setenta y cinco por ciento, junto con todo su contenido.",
+   "ancho": 403,
+   "alto": 198
+  },
+  {
+   "n": 5,
+   "archivo": "05.png",
+   "titulo": "Radio de borde",
+   "parrafos": [
+    "Redondea las esquinas con un radio grande, suavizando tarjetas, botones e imágenes."
+   ],
+   "texto": "Radio de borde\nRedondea las esquinas con un radio grande, suavizando tarjetas, botones e imágenes.",
+   "ancho": 403,
+   "alto": 198
+  },
+  {
+   "n": 6,
+   "archivo": "06.png",
+   "titulo": "Ancho de borde",
+   "parrafos": [
+    "Establece un ancho de borde de cuatro píxeles, produciendo un contorno grueso y visible."
+   ],
+   "texto": "Ancho de borde\nEstablece un ancho de borde de cuatro píxeles, produciendo un contorno grueso y visible.",
+   "ancho": 403,
+   "alto": 198
+  },
+  {
+   "n": 7,
+   "archivo": "07.png",
+   "titulo": "Estilo de borde",
+   "parrafos": [
+    "Cambia el estilo del borde a segmentos discontinuos, común en zonas de arrastre de archivos."
+   ],
+   "texto": "Estilo de borde\nCambia el estilo del borde a segmentos discontinuos, común en zonas de arrastre de archivos.",
+   "ancho": 403,
+   "alto": 282
+  },
+  {
+   "n": 8,
+   "archivo": "08.png",
+   "titulo": "Colapso de borde",
+   "parrafos": [
+    "Fusiona los bordes de celdas adyacentes de una tabla en una única línea compartida."
+   ],
+   "texto": "Colapso de borde\nFusiona los bordes de celdas adyacentes de una tabla en una única línea compartida.\nCelda 1\tCelda 2\nDato A\tDato B\nDato C\tDato D",
+   "ancho": 403,
+   "alto": 282
+  },
+  {
+   "n": 9,
+   "archivo": "09.png",
+   "titulo": "Bordes separados",
+   "parrafos": [
+    "Mantiene los bordes de cada celda independientes y deja un espacio de 4px entre ellos."
+   ],
+   "texto": "Bordes separados\nMantiene los bordes de cada celda independientes y deja un espacio de 4px entre ellos.\nCelda 1\tCelda 2\nDato A\tDato B\nDato C\tDato D",
+   "ancho": 403,
+   "alto": 282
+  },
+  {
+   "n": 10,
+   "archivo": "10.png",
+   "titulo": "Contorno",
+   "parrafos": [
+    "Haz clic en las cajas de texto para notar la diferencia al seleccionarlas."
+   ],
+   "texto": "Contorno\nHaz clic en las cajas de texto para notar la diferencia al seleccionarlas.",
+   "ancho": 403,
+   "alto": 230
+  },
+  {
+   "n": 11,
+   "archivo": "11.png",
+   "titulo": "Borde",
+   "parrafos": [
+    "Añade un borde de un píxel en los cuatro lados y lo colorea de negro."
+   ],
+   "texto": "Borde\nAñade un borde de un píxel en los cuatro lados y lo colorea de negro.",
+   "ancho": 403,
+   "alto": 230
+  },
+  {
+   "n": 12,
+   "archivo": "12.png",
+   "titulo": "Borde superior",
+   "parrafos": [
+    "Aplica un borde negro de dos píxeles solo en el lado superior del elemento."
+   ],
+   "texto": "Borde superior\nAplica un borde negro de dos píxeles solo en el lado superior del elemento.",
+   "ancho": 403,
+   "alto": 230
+  },
+  {
+   "n": 13,
+   "archivo": "13.png",
+   "titulo": "Borde derecho",
+   "parrafos": [
+    "Aplica un borde negro grueso de cuatro píxeles solo en el lado derecho."
+   ],
+   "texto": "Borde derecho\nAplica un borde negro grueso de cuatro píxeles solo en el lado derecho.",
+   "ancho": 403,
+   "alto": 200
+  },
+  {
+   "n": 14,
+   "archivo": "14.png",
+   "titulo": "Borde izquierdo",
+   "parrafos": [
+    "Añade un borde negro de cuatro píxeles solo en el lado izquierdo, frecuente en citas destacadas."
+   ],
+   "texto": "Borde izquierdo\nAñade un borde negro de cuatro píxeles solo en el lado izquierdo, frecuente en citas destacadas.",
+   "ancho": 403,
+   "alto": 200
+  },
+  {
+   "n": 15,
+   "archivo": "15.png",
+   "titulo": "Borde inferior",
+   "parrafos": [
+    "Añade un borde negro de cuatro píxeles únicamente en la parte inferior, típico como separador."
+   ],
+   "texto": "Borde inferior\nAñade un borde negro de cuatro píxeles únicamente en la parte inferior, típico como separador.",
+   "ancho": 403,
+   "alto": 200
+  },
+  {
+   "n": 16,
+   "archivo": "16.png",
+   "titulo": "Opacidad de borde",
+   "parrafos": [
+    "Colorea el borde de índigo con cincuenta por ciento de opacidad, usando la sintaxis con barra de v4."
+   ],
+   "texto": "Opacidad de borde\nColorea el borde de índigo con cincuenta por ciento de opacidad, usando la sintaxis con barra de v4.",
+   "ancho": 403,
+   "alto": 204
+  },
+  {
+   "n": 17,
+   "archivo": "17.png",
+   "titulo": "Dividir verticalmente",
+   "parrafos": [
+    "Primer elemento",
+    "Segundo elemento",
+    "Tercer elemento"
+   ],
+   "texto": "Dividir verticalmente\nPrimer elemento\nSegundo elemento\nTercer elemento",
+   "ancho": 403,
+   "alto": 204
+  },
+  {
+   "n": 18,
+   "archivo": "18.png",
+   "titulo": "Dividir horizontalmente",
+   "parrafos": [
+    "Primero",
+    "Segundo",
+    "Tercero"
+   ],
+   "texto": "Dividir horizontalmente\nPrimero\nSegundo\nTercero",
+   "ancho": 403,
+   "alto": 204
+  },
+  {
+   "n": 19,
+   "archivo": "19.png",
+   "titulo": "Opacidad de división",
+   "parrafos": [
+    "Primer elemento",
+    "Segundo elemento",
+    "Tercer elemento"
+   ],
+   "texto": "Opacidad de división\nPrimer elemento\nSegundo elemento\nTercer elemento",
+   "ancho": 403,
+   "alto": 210
+  },
+  {
+   "n": 20,
+   "archivo": "20.png",
+   "titulo": "Estilo de división",
+   "parrafos": [
+    "Primer elemento",
+    "Segundo elemento",
+    "Tercer elemento"
+   ],
+   "texto": "Estilo de división\nPrimer elemento\nSegundo elemento\nTercer elemento",
+   "ancho": 403,
+   "alto": 210
+  },
+  {
+   "n": 21,
+   "archivo": "21.png",
+   "titulo": "Ancho de división",
+   "parrafos": [
+    "Primer elemento",
+    "Segundo elemento con línea gruesa",
+    "Tercer elemento"
+   ],
+   "texto": "Ancho de división\nPrimer elemento\nSegundo elemento con línea gruesa\nTercer elemento",
+   "ancho": 403,
+   "alto": 210
+  },
+  {
+   "n": 22,
+   "archivo": "22.png",
+   "titulo": "Escala de grises",
+   "parrafos": [
+    "Este bloque tiene sus colores apagados al 50% hacia una escala de grises."
+   ],
+   "texto": "Escala de grises\nEste bloque tiene sus colores apagados al 50% hacia una escala de grises.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 23,
+   "archivo": "23.png",
+   "titulo": "Filtro de fondo",
+   "parrafos": [
+    "Desenfoca ligeramente lo que hay detrás del elemento, creando el efecto de vidrio esmerilado."
+   ],
+   "texto": "Filtro de fondo\nDesenfoca ligeramente lo que hay detrás del elemento, creando el efecto de vidrio esmerilado.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 24,
+   "archivo": "24.png",
+   "titulo": "Opacidad de filtro de fondo",
+   "parrafos": [
+    "Aplica una opacidad del cincuenta por ciento al filtro del fondo, atenuando lo que se ve a través."
+   ],
+   "texto": "Opacidad de filtro de fondo\nAplica una opacidad del cincuenta por ciento al filtro del fondo, atenuando lo que se ve a través.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 25,
+   "archivo": "25.png",
+   "titulo": "Desenfoque de fondo",
+   "parrafos": [
+    "Desenfoca suavemente el contenido situado detrás del elemento."
+   ],
+   "texto": "Desenfoque de fondo\nDesenfoca suavemente el contenido situado detrás del elemento.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 26,
+   "archivo": "26.png",
+   "titulo": "Brillo de fondo",
+   "parrafos": [
+    "Reduce al setenta y cinco por ciento el brillo del contenido que se ve detrás del elemento."
+   ],
+   "texto": "Brillo de fondo\nReduce al setenta y cinco por ciento el brillo del contenido que se ve detrás del elemento.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 27,
+   "archivo": "27.png",
+   "titulo": "Escala de grises de fondo",
+   "parrafos": [
+    "Desatura a medias el contenido de fondo visible a través del elemento, sin afectar al elemento."
+   ],
+   "texto": "Escala de grises de fondo\nDesatura a medias el contenido de fondo visible a través del elemento, sin afectar al elemento.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 28,
+   "archivo": "28.png",
+   "titulo": "Rotación de matiz de fondo",
+   "parrafos": [
+    "Gira noventa grados el matiz de los colores del fondo visible a través del elemento."
+   ],
+   "texto": "Rotación de matiz de fondo\nGira noventa grados el matiz de los colores del fondo visible a través del elemento.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 29,
+   "archivo": "29.png",
+   "titulo": "Inversión de fondo",
+   "parrafos": [
+    "Invierte por completo los colores del fondo visible, generando un efecto de negativo fotográfico."
+   ],
+   "texto": "Inversión de fondo\nInvierte por completo los colores del fondo visible, generando un efecto de negativo fotográfico.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 30,
+   "archivo": "30.png",
+   "titulo": "Opacidad de fondo",
+   "parrafos": [
+    "Aplica una opacidad del cincuenta por ciento al filtro del fondo, atenuando lo que se ve a través."
+   ],
+   "texto": "Opacidad de fondo\nAplica una opacidad del cincuenta por ciento al filtro del fondo, atenuando lo que se ve a través.",
+   "ancho": 403,
+   "alto": 184
+  },
+  {
+   "n": 31,
+   "archivo": "31.png",
+   "titulo": "Saturación de fondo",
+   "parrafos": [
+    "Aumenta un cincuenta por ciento la saturación del fondo visible, haciendo los colores más vivos."
+   ],
+   "texto": "Saturación de fondo\nAumenta un cincuenta por ciento la saturación del fondo visible, haciendo los colores más vivos.",
+   "ancho": 403,
+   "alto": 274
+  },
+  {
+   "n": 32,
+   "archivo": "32.png",
+   "titulo": "Sepia de fondo",
+   "parrafos": [
+    "Aplica un tono sepia del cincuenta por ciento al fondo visible, con aspecto de foto antigua."
+   ],
+   "texto": "Sepia de fondo\nAplica un tono sepia del cincuenta por ciento al fondo visible, con aspecto de foto antigua.",
+   "ancho": 403,
+   "alto": 274
+  },
+  {
+   "n": 33,
+   "archivo": "33.png",
+   "titulo": "Modo de mezcla",
+   "parrafos": [
+    "Mezcla el elemento con lo que tiene debajo aclarando colores, como el modo pantalla de Photoshop."
+   ],
+   "texto": "Modo de mezcla\nMezcla el elemento con lo que tiene debajo aclarando colores, como el modo pantalla de Photoshop.",
+   "ancho": 403,
+   "alto": 274
+  },
+  {
+   "n": 34,
+   "archivo": "34.png",
+   "titulo": "Modo de mezcla",
+   "parrafos": [
+    "Mezcla conservando el valor más oscuro de cada canal entre el elemento y lo que tiene debajo."
+   ],
+   "texto": "Modo de mezcla\nMezcla conservando el valor más oscuro de cada canal entre el elemento y lo que tiene debajo.",
+   "ancho": 403,
+   "alto": 250
+  },
+  {
+   "n": 35,
+   "archivo": "35.png",
+   "titulo": "Ruta de recorte",
+   "parrafos": [
+    "Recorta el elemento con un polígono de cuatro puntos, dejando un borde inferior en diagonal."
+   ],
+   "texto": "Ruta de recorte\nRecorta el elemento con un polígono de cuatro puntos, dejando un borde inferior en diagonal.",
+   "ancho": 403,
+   "alto": 250
+  },
+  {
+   "n": 36,
+   "archivo": "36.png",
+   "titulo": "Forma exterior",
+   "parrafos": [
+    "Hace que el texto fluya alrededor de un círculo en lugar de una caja rectangular. Solo funciona en elementos con float y con ancho y alto definidos."
+   ],
+   "texto": "Forma exterior\nHace que el texto fluya alrededor de un círculo en lugar de una caja rectangular. Solo funciona en elementos con float y con ancho y alto definidos.",
+   "ancho": 403,
+   "alto": 250
+  },
+  {
+   "n": 37,
+   "archivo": "37.png",
+   "titulo": "Aislamiento de capa",
+   "parrafos": [
+    "Crea un contexto de apilamiento propio para el elemento. Su z-index y el de sus hijos quedan contenidos dentro de él y no se mezclan con los de elementos externos."
+   ],
+   "texto": "Aislamiento de capa\nCrea un contexto de apilamiento propio para el elemento. Su z-index y el de sus hijos quedan contenidos dentro de él y no se mezclan con los de elementos externos.",
+   "ancho": 403,
+   "alto": 297
+  },
+  {
+   "n": 38,
+   "archivo": "38.png",
+   "titulo": "Ajuste de objeto",
+   "parrafos": [
+    "Escala la imagen o el video para que quepa completo dentro de su caja, conservando la proporción. Pueden quedar espacios vacíos a los lados o arriba y abajo."
+   ],
+   "texto": "Ajuste de objeto\nEscala la imagen o el video para que quepa completo dentro de su caja, conservando la proporción. Pueden quedar espacios vacíos a los lados o arriba y abajo.",
+   "ancho": 403,
+   "alto": 297
+  },
+  {
+   "n": 39,
+   "archivo": "39.png",
+   "titulo": "Posición de objeto",
+   "parrafos": [
+    "Centra el contenido de una imagen o video dentro de su caja. Es útil junto con object-cover, cuando el medio es más grande que el contenedor y se recorta."
+   ],
+   "texto": "Posición de objeto\nCentra el contenido de una imagen o video dentro de su caja. Es útil junto con object-cover, cuando el medio es más grande que el contenedor y se recorta.",
+   "ancho": 403,
+   "alto": 297
+  }
+ ]
+}
